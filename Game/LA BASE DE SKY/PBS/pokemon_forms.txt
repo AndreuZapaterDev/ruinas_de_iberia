@@ -1688,6 +1688,7 @@ Height = 9.8
 Weight = 430.0
 Pokedex = Experimentó una regresión a causa de la energía primigenia que albergaba el Prisma Azul. Su cuerpo parece estar compuesto de agua marina.
 Generation = 6
+Flags = Legendary,CannotDynamax
 #-------------------------------
 [GROUDON,1]
 FormName = Forma Primigenia
@@ -1701,6 +1702,7 @@ Height = 5.0
 Weight = 999.7
 Pokedex = Recuperó su forma original gracias al Prisma Rojo. Su cuerpo rebosa de energía en forma de magma incandescente.
 Generation = 6
+Flags = Legendary,CannotDynamax
 #-------------------------------
 [RAYQUAZA,1]
 FormName = Mega Rayquaza
@@ -3565,6 +3567,7 @@ Abilities = NEUROFORCE
 Height = 7.5
 Color = Yellow
 Pokedex = Esta forma es el resultado de haber absorbido una gran cantidad de energía luminosa. Emite rayos láser por todo el cuerpo.
+Flags = Legendary,CannotDynamax
 #-------------------------------
 [NECROZMA,4]
 PokedexForm = 3
@@ -3577,6 +3580,7 @@ EVs = ATTACK,1,SPECIAL_ATTACK,1,SPEED,1
 Abilities = NEUROFORCE
 Height = 7.5
 Color = Yellow
+Flags = Legendary,CannotDynamax
 #-------------------------------
 [MAGEARNA,1]
 FormName = Forma Color Vetusta
